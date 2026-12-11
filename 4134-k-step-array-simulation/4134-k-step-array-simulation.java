@@ -10,7 +10,7 @@ class Solution {
                     updated[i]-=1;
                 }
             }
-            nums = updated.clone();
+            nums = updated;
             k--;
         }
         return nums;
