@@ -48,6 +48,7 @@
 | [0347-top-k-frequent-elements](https://github.com/rajaditya5482-star/Leetcode-Important/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0804-unique-morse-code-words](https://github.com/rajaditya5482-star/Leetcode-Important/tree/main/0804-unique-morse-code-words/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/rajaditya5482-star/Leetcode-Important/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/rajaditya5482-star/Leetcode-Important/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/rajaditya5482-star/Leetcode-Important/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/rajaditya5482-star/Leetcode-Important/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/rajaditya5482-star/Leetcode-Important/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
@@ -57,6 +58,7 @@
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/rajaditya5482-star/Leetcode-Important/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0804-unique-morse-code-words](https://github.com/rajaditya5482-star/Leetcode-Important/tree/main/0804-unique-morse-code-words/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/rajaditya5482-star/Leetcode-Important/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -111,6 +113,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rajaditya5482-star/Leetcode-Important/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/rajaditya5482-star/Leetcode-Important/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/rajaditya5482-star/Leetcode-Important/tree/main/3360-stone-removal-game/) | Easy |
 ## Design
 | Problem Name | Difficulty |
